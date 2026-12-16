@@ -38,7 +38,7 @@ jobs:
           fetch-depth: 0 # MinVer computes the version from tag history
           persist-credentials: false
 
-      - uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
+      - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
         with:
           cache: false # this workflow publishes what it builds; never restore a cache a PR could have written
         env:
@@ -92,7 +92,7 @@ jobs:
         fetch-depth: 0 # MinVer computes the version from tag history
         persist-credentials: false
 
-    - uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
+    - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
       with:
         cache: false # a release never restores a cache PR builds could have written
       env:
