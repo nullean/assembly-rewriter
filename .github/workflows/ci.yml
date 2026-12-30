@@ -74,7 +74,7 @@ jobs:
           if-no-files-found: error
 
   zizmor:
-    uses: nullean/.github/.github/workflows/zizmor.yml@0fb15f4b8fa934bf33af71b9127816f94ab7380a # v1.6.2
+    uses: nullean/.github/.github/workflows/zizmor.yml@6cc1a2323158b7d8ee4447d816c3fb0fa2b585ca # v1.8.0
     permissions:
       contents: read
 
