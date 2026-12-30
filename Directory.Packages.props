@@ -5,10 +5,10 @@
 
   <!-- the tool -->
   <ItemGroup>
-    <PackageVersion Include="ILRepack.Lib" Version="2.0.48" />
+    <PackageVersion Include="ILRepack.Lib" Version="2.0.49" />
     <PackageVersion Include="MinVer" Version="8.0.0" />
     <PackageVersion Include="Mono.Cecil" Version="0.11.6" />
-    <PackageVersion Include="Nullean.Argh" Version="0.31.1" />
+    <PackageVersion Include="Nullean.Argh" Version="0.31.2" />
   </ItemGroup>
 
   <!-- build/scripts -->
